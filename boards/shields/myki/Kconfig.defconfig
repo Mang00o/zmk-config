@@ -1,0 +1,16 @@
+if SHIELD_MYKI_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "myki"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif # SHIELD_MYKI_LEFT
+
+if SHIELD_MYKI_LEFT || SHIELD_MYKI_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif # SHIELD_MYKI_LEFT || SHIELD_MYKI_RIGHT

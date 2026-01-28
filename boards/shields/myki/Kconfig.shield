@@ -1,0 +1,5 @@
+config SHIELD_MYKI_LEFT
+    def_bool $(shields_list_contains,myki_left)
+
+config SHIELD_MYKI_RIGHT
+    def_bool $(shields_list_contains,myki_right)
